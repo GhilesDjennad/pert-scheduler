@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Analyse des besoins",
+    "duration": 3,
+    "predecessors": []
+  },
+  {
+    "id": 2,
+    "name": "Conception",
+    "duration": 2,
+    "predecessors": [1]
+  },
+  {
+    "id": 3,
+    "name": "Préparation de l'environnement",
+    "duration": 1,
+    "predecessors": [1]
+  },
+  {
+    "id": 4,
+    "name": "Développement du module A",
+    "duration": 4,
+    "predecessors": [2, 3]
+  },
+  {
+    "id": 5,
+    "name": "Développement du module B",
+    "duration": 3,
+    "predecessors": [2]
+  },
+  {
+    "id": 6,
+    "name": "Tests",
+    "duration": 2,
+    "predecessors": [4, 5]
+  },
+  {
+    "id": 7,
+    "name": "Déploiement",
+    "duration": 1,
+    "predecessors": [6]
+  }
+]
