@@ -1,8 +1,8 @@
 """
-- lire le fichier JSON
-- extraire les données
-- créer les objets Task
-- retourner une liste de tâches
+- Lire le fichier JSON
+- Extraire les données
+- Créer les objets Task
+- Retourner une liste de tâches
 """
 
 import json
