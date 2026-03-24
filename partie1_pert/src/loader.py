@@ -27,4 +27,12 @@ def load_data(filename):
         
     return tasks
 
+def build_task_map(tasks):
+    tasks_map = {}
     
+    for task in tasks:
+        tasks_map[task.task_id] = task
+        
+    return tasks_map
+        
+  
