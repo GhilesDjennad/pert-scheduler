@@ -14,7 +14,7 @@ from src.pert import (
 from src.graph_drawer import draw_pert_graph
 
 # Nom de base du fichier de données à utiliser
-filename = "invalid_tasks"
+filename = "tasks"
 
 # Chargement des tâches depuis le fichier JSON
 tasks = load_data(filename + ".json")
