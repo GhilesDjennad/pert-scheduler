@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Analyse des besoins",
+    "duration": 3,
+    "predecessors": []
+  },
+  {
+    "id": 2,
+    "name": "",
+    "duration": 2,
+    "predecessors": [1]
+  },
+  {
+    "id": 2,
+    "name": "Conception détaillée",
+    "duration": 4,
+    "predecessors": [99]
+  },
+  {
+    "id": 4,
+    "name": "Développement",
+    "duration": -3,
+    "predecessors": [2]
+  },
+  {
+    "id": 5,
+    "name": "Tests unitaires",
+    "duration": 2,
+    "predecessors": 4
+  },
+  {
+    "id": 6,
+    "name": "Déploiement",
+    "duration": 1,
+    "predecessors": [6]
+  }
+]
